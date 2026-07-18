@@ -11,6 +11,60 @@ It does four things:
 
 This intentionally does not bypass locks, CAPTCHA, bot checks, or account permissions. It maps and extracts content the active session can load.
 
+## Agent Context / Handoff
+
+This project started as a simple Math Academy scraper, but the scraper itself is now mostly working. The important current milestone is that it can combine two different structures:
+
+- Course order: `Course -> Units -> Modules/Sections -> Topics`
+- Knowledge graph order: `Prerequisite topic -> Dependent topic`
+
+Those are intentionally separate. Course order tells us how Math Academy sequences topics for a student. The prerequisite graph tells us what each topic depends on and what it unlocks.
+
+Current processed state in `data/processed/`:
+
+- `course_maps.json`: 4 mapped courses from the Mathematics for Machine Learning sequence.
+- `course_topics.json`: 1,341 ordered course-topic positions.
+- `api_lessons.json`: 1,389 parsed lesson API records.
+- `api_lesson_content.json`: 1,389 lessons with 16,195 extracted content blocks.
+- `knowledge_graph.json`: 1,471 topic nodes and 4,124 prerequisite edges.
+
+Mapped courses:
+
+- Course `113`: Mathematical Foundations I, 357 topics.
+- Course `111`: Mathematical Foundations II, 360 topics.
+- Course `136`: Mathematical Foundations III, 323 topics.
+- Course `145`: Mathematics for Machine Learning, 301 topics.
+
+Key discoveries:
+
+- Accessible topic pages expose clean JSON at `/api/lessons/{topic_id}`.
+- The lesson payload shape is `data["lesson"]["topic"]` and `data["lesson"]["steps"]`.
+- Step content can appear under `step["tutorial"]`, `step["example"]`, or `step["question"]`.
+- Prerequisites can appear under `step["example"]["keyPrerequisites"]` and also under `step["question"]["example"]["keyPrerequisites"]`.
+- Math Academy inline math uses markup like `[math]...[/math]`; keep that raw markup for now. Rendering conversion should happen later in the app layer.
+
+The current parser writes lesson metadata for graph building and a separate content file for the future app:
+
+- `api_lessons.json` keeps `topic_id`, `topic_name`, `steps`, `prerequisites`, and source metadata.
+- `api_lesson_content.json` keeps `topic_id`, `title`, `lesson_id`, `content_blocks`, and `key_prerequisites`.
+
+The next real milestone is not random graph expansion. The next step is to use the mapped course topics as the spine:
+
+1. Keep fetching missing lesson APIs from `course_topics.json`.
+2. Re-run `parse-api-lessons`.
+3. Re-run `build-graph`.
+4. Build an app that can show both:
+   - Course view: `Foundations II -> Unit 1 -> Section 1.1 -> Topic 1.1.1`
+   - Graph view: `This topic depends on A, B, C and unlocks X, Y, Z`
+
+The eventual AI layer should attach to each topic:
+
+- original Math Academy explanation
+- intuition-first explanation
+- formal/proof explanation
+- prerequisite recap
+- generated practice
+
 ## Setup
 
 ```bash

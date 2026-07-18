@@ -1,0 +1,12 @@
+{
+  "url": "https://www.mathacademy.com/api/lessons/3057",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "source_page": "https://www.mathacademy.com/topics/3057",
+  "capture_kind": "direct_lesson_api",
+  "fetched_at": "2026-05-12T04:19:19.768711+00:00",
+  "payload_path": "data/api/api_lessons_3057_8b73fc2bba.json",
+  "bytes": 506353,
+  "content_hash": "68aa69dcc4d630a986ff8c3e82c9652fb00257199cf9be48a099ac8881fc4957",
+  "parse_error": null
+}

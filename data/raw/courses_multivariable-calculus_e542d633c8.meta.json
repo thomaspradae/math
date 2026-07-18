@@ -1,0 +1,20 @@
+{
+  "url": "https://www.mathacademy.com/courses/multivariable-calculus",
+  "final_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+  "title": "Math Academy",
+  "http_status": 200,
+  "page_type": "course_page",
+  "fetched_at": "2026-05-12T03:35:47.245659+00:00",
+  "raw_path": "data/raw/courses_multivariable-calculus_e542d633c8.html",
+  "html_bytes": 188474,
+  "content_hash": "da2be3e5524ada2e58e2f1e956f1214d8387be97d59c1aa348ed4e0fc99644fb",
+  "xhr_or_fetch": [
+    {
+      "url": "https://www.mathacademy.com/api/tasks/8480816/events",
+      "status": 200,
+      "resource_type": "xhr",
+      "content_type": "application/json; charset=utf-8"
+    }
+  ],
+  "error": null
+}

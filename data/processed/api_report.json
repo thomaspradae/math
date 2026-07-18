@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "final_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "page_error": null,
+    "api_responses": [
+      {
+        "url": "https://www.mathacademy.com/api/lessons/1920",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "source_page": "https://www.mathacademy.com/topics/1920?courseId=145",
+        "capture_kind": "network",
+        "fetched_at": "2026-05-12T03:40:58.356591+00:00",
+        "payload_path": "data/api/api_lessons_1920_2e4a47dcfb.json",
+        "bytes": 322959,
+        "content_hash": "0d82fb36c89b2f5e40cdd3e31f59e87381655e1325da2932877cc393e79ee7e3",
+        "parse_error": null
+      },
+      {
+        "url": "https://www.mathacademy.com/api/tasks/10153700/events",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "source_page": "https://www.mathacademy.com/topics/1920?courseId=145",
+        "capture_kind": "network",
+        "fetched_at": "2026-05-12T03:40:58.359768+00:00",
+        "payload_path": "data/api/api_tasks_10153700_events_9e4ad1de78.json",
+        "bytes": 14,
+        "content_hash": "247fb85306c7b6f642aee12a918f957c0b9a12bb7ec0137ac820deb73746f779",
+        "parse_error": null
+      }
+    ],
+    "api_response_count": 2
+  }
+]

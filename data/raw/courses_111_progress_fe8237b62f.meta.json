@@ -1,0 +1,13 @@
+{
+  "url": "https://www.mathacademy.com/courses/111/progress",
+  "final_url": "https://www.mathacademy.com/courses/111/progress",
+  "title": "Math Academy",
+  "http_status": 200,
+  "page_type": "course_page",
+  "fetched_at": "2026-05-12T04:12:36.151094+00:00",
+  "raw_path": "data/raw/courses_111_progress_fe8237b62f.html",
+  "html_bytes": 304911,
+  "content_hash": "3c640d4e4b598fb636f260093b835130a683cee1363696437cb33d17596cd28d",
+  "xhr_or_fetch": [],
+  "error": null
+}

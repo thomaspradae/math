@@ -1,0 +1,98 @@
+[
+  {
+    "url": "https://www.mathacademy.com/tasks/8480816/topics/434/review",
+    "final_url": "https://www.mathacademy.com/tasks/8480816/topics/434/review",
+    "title": "Math Academy",
+    "http_status": 200,
+    "page_type": "lesson_or_review_page",
+    "fetched_at": "2026-05-12T03:35:45.262184+00:00",
+    "raw_path": "data/raw/tasks_8480816_topics_434_review_0f641cc104.html",
+    "html_bytes": 72281,
+    "content_hash": "7205c2cf2b4e2e60289c350987db480a0ec0c39f139c6c6e52b1e6d7379105cc",
+    "xhr_or_fetch": [
+      {
+        "url": "https://www.mathacademy.com/api/tasks/8480816/events",
+        "status": 200,
+        "resource_type": "xhr",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://www.mathacademy.com/api/tasks/8480816/events",
+        "status": 200,
+        "resource_type": "xhr",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://www.mathacademy.com/api/tasks/8480816/review/434/state",
+        "status": 200,
+        "resource_type": "xhr",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://www.mathacademy.com/api/tasks/8480816/events",
+        "status": 200,
+        "resource_type": "xhr",
+        "content_type": "application/json; charset=utf-8"
+      }
+    ],
+    "error": null
+  },
+  {
+    "url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "final_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "title": "Math Academy",
+    "http_status": 200,
+    "page_type": "course_page",
+    "fetched_at": "2026-05-12T03:35:47.245659+00:00",
+    "raw_path": "data/raw/courses_multivariable-calculus_e542d633c8.html",
+    "html_bytes": 188474,
+    "content_hash": "da2be3e5524ada2e58e2f1e956f1214d8387be97d59c1aa348ed4e0fc99644fb",
+    "xhr_or_fetch": [
+      {
+        "url": "https://www.mathacademy.com/api/tasks/8480816/events",
+        "status": 200,
+        "resource_type": "xhr",
+        "content_type": "application/json; charset=utf-8"
+      }
+    ],
+    "error": null
+  },
+  {
+    "url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "final_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "title": "Math Academy",
+    "http_status": 200,
+    "page_type": "lesson_or_review_page",
+    "fetched_at": "2026-05-12T03:35:51.624424+00:00",
+    "raw_path": "data/raw/topics_1920_4fbf01be_05b840b280.html",
+    "html_bytes": 449654,
+    "content_hash": "1987b27cc3e7dbd45ff278a49a7741ee96652fd4e13b70f2f627d9a6caede7df",
+    "xhr_or_fetch": [
+      {
+        "url": "https://www.mathacademy.com/api/lessons/1920",
+        "status": 200,
+        "resource_type": "xhr",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://www.mathacademy.com/api/tasks/10153635/events",
+        "status": 200,
+        "resource_type": "xhr",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://www.mathacademy.com/api/tasks/10153635/events",
+        "status": 200,
+        "resource_type": "xhr",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://www.mathacademy.com/api/tasks/10153635/events",
+        "status": 200,
+        "resource_type": "xhr",
+        "content_type": "application/json; charset=utf-8"
+      }
+    ],
+    "error": null
+  }
+]

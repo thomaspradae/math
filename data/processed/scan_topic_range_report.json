@@ -1,0 +1,14 @@
+{
+  "range": {
+    "start_id": 1900,
+    "end_id": 2000
+  },
+  "candidate_topic_ids": 0,
+  "skipped_existing": 101,
+  "fetched": 0,
+  "ok": 0,
+  "failed": 0,
+  "interrupted": false,
+  "buckets": {},
+  "results": []
+}

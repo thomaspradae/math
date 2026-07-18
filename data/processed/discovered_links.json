@@ -1,0 +1,434 @@
+[
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/4th-grade-math",
+    "text": "4th Grade Math",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/5th-grade-math",
+    "text": "5th Grade Math",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/6th-grade-math",
+    "text": "6th Grade Math",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/7th-grade-math",
+    "text": "7th Grade Math",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/prealgebra",
+    "text": "Prealgebra",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/algebra-i",
+    "text": "Algebra I",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/geometry",
+    "text": "Geometry",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/algebra-ii",
+    "text": "Algebra II",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/precalculus",
+    "text": "Precalculus",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/integrated-math-i",
+    "text": "Integrated Math I",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/integrated-math-ii",
+    "text": "Integrated Math II",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/integrated-math-iii",
+    "text": "Integrated Math III",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/integrated-math-i-honors",
+    "text": "Integrated Math I (Honors)",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/integrated-math-ii-honors",
+    "text": "Integrated Math II (Honors)",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/integrated-math-iii-honors",
+    "text": "Integrated Math III (Honors)",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/sat-math-fundamentals",
+    "text": "SAT Math Fundamentals",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/sat-math-prep",
+    "text": "SAT Math Prep",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/act-math",
+    "text": "ACT Math",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/ap-calculus-ab",
+    "text": "AP Calculus AB",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/ap-calculus-bc",
+    "text": "AP Calculus BC",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/mathematical-foundations-i",
+    "text": "Mathematical Foundations I",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/mathematical-foundations-ii",
+    "text": "Mathematical Foundations II",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/mathematical-foundations-iii",
+    "text": "Mathematical Foundations III",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/calculus-i",
+    "text": "Calculus I",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/calculus-ii",
+    "text": "Calculus II",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/linear-algebra",
+    "text": "Linear Algebra",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "text": "Multivariable Calculus",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/methods-of-proof",
+    "text": "Methods of Proof",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/differential-equations",
+    "text": "Differential Equations",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/discrete-mathematics",
+    "text": "Discrete Mathematics",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/probability-and-statistics",
+    "text": "Probability & Statistics",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/mathematics-for-machine-learning",
+    "text": "Mathematics For Machine Learning",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/mathematical-methods-for-the-physical-sciences-i",
+    "text": "Mathematical Methods for the Physical Sciences I",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/mathematical-methods-for-the-physical-sciences-ii",
+    "text": "Mathematical Methods for the Physical Sciences II",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "href": "https://www.mathacademy.com/courses/abstract-algebra",
+    "text": "Abstract Algebra",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/4th-grade-math",
+    "text": "4th Grade Math",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/5th-grade-math",
+    "text": "5th Grade Math",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/6th-grade-math",
+    "text": "6th Grade Math",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/7th-grade-math",
+    "text": "7th Grade Math",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/prealgebra",
+    "text": "Prealgebra",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/algebra-i",
+    "text": "Algebra I",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/geometry",
+    "text": "Geometry",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/algebra-ii",
+    "text": "Algebra II",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/precalculus",
+    "text": "Precalculus",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/integrated-math-i",
+    "text": "Integrated Math I",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/integrated-math-ii",
+    "text": "Integrated Math II",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/integrated-math-iii",
+    "text": "Integrated Math III",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/integrated-math-i-honors",
+    "text": "Integrated Math I (Honors)",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/integrated-math-ii-honors",
+    "text": "Integrated Math II (Honors)",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/integrated-math-iii-honors",
+    "text": "Integrated Math III (Honors)",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/sat-math-fundamentals",
+    "text": "SAT Math Fundamentals",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/sat-math-prep",
+    "text": "SAT Math Prep",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/act-math",
+    "text": "ACT Math",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/ap-calculus-ab",
+    "text": "AP Calculus AB",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/ap-calculus-bc",
+    "text": "AP Calculus BC",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/mathematical-foundations-i",
+    "text": "Mathematical Foundations I",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/mathematical-foundations-ii",
+    "text": "Mathematical Foundations II",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/mathematical-foundations-iii",
+    "text": "Mathematical Foundations III",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/calculus-i",
+    "text": "Calculus I",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/calculus-ii",
+    "text": "Calculus II",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/linear-algebra",
+    "text": "Linear Algebra",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/multivariable-calculus",
+    "text": "Multivariable Calculus",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/methods-of-proof",
+    "text": "Methods of Proof",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/differential-equations",
+    "text": "Differential Equations",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/discrete-mathematics",
+    "text": "Discrete Mathematics",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/probability-and-statistics",
+    "text": "Probability & Statistics",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/mathematics-for-machine-learning",
+    "text": "Mathematics For Machine Learning",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/mathematical-methods-for-the-physical-sciences-i",
+    "text": "Mathematical Methods for the Physical Sciences I",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/mathematical-methods-for-the-physical-sciences-ii",
+    "text": "Mathematical Methods for the Physical Sciences II",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/abstract-algebra",
+    "text": "Abstract Algebra",
+    "kind": "course"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/courses/145/progress",
+    "text": "Mathematics for Machine Learning",
+    "kind": "course_progress"
+  },
+  {
+    "source_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+    "href": "https://www.mathacademy.com/topics/the-vector-equation-of-a-line-1376",
+    "text": "The Vector Equation of a Line",
+    "kind": "topic"
+  }
+]

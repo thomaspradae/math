@@ -1,0 +1,3060 @@
+<!DOCTYPE html><html><head>
+        <title>Math Academy</title>
+        <meta charset="utf-8">
+
+        <link rel="shortcut icon" href="/img/favicon.ico">
+        <link rel="stylesheet" href="/css/app.css">
+        <link rel="stylesheet" href="/css/mathquill.css">
+        <link rel="stylesheet" href="/css/math-editor.css">
+
+        <link rel="stylesheet" href="/css/prism.css">
+        <script type="text/javascript" src="/js/prism.js"></script>
+
+        <script type="text/javascript" src="/js/jquery.1.11.0.min.js"></script>
+
+        <script>
+            $.noConflict();
+            // Code that uses other library's $ can follow here.
+        </script>
+
+        <script type="text/javascript" src="/js/mathquill.v2.1.min.js"></script>
+        <script type="text/javascript" src="/js/math-editor.js"></script> 
+        <script type="text/javascript" src="/js/mathjax-config.js"></script>
+        <script type="text/javascript" id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+        <!--
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+        <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+        <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous" onload="renderMathInElement(document.body);"></script>        
+        <script type="text/javascript" src="/js/katex-config.js"></script>
+        -->
+
+        <script>
+            function showSupportDialog() {
+                const dlg = new SupportDialog();
+                dlg.show();
+            }            
+        </script>
+
+        <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.10.6/moment.min.js"></script>
+        <script type="text/javascript" src="/js/commonFunctions.js"></script>
+        <script type="text/javascript" src="/js/core.js"></script>
+        <script type="text/javascript" src="/js/core-ui.js"></script>
+        <script type="text/javascript" src="/js/api.js"></script>
+        <script type="text/javascript" src="/js/api-new.js"></script>
+        <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/0.4.1/html2canvas.js"></script>
+        <script type="text/javascript" src="/js/jdom.js"></script>
+        <script type="text/javascript" src="/js/header.js"></script>
+
+        <script>
+            var userTimeZone = 'America/Bogota';
+            checkTimeZone(userTimeZone);
+        </script>
+
+        <style>
+            div#courseNameHeader {
+                margin-top: 50px;
+            }            
+        </style>        
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/input/tex/extensions/color.js" charset="UTF-8"></script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/input/tex/extensions/enclose.js" charset="UTF-8"></script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/input/tex/extensions/bbox.js" charset="UTF-8"></script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/input/tex/extensions/cancel.js" charset="UTF-8"></script><style type="text/css">.CtxtMenu_InfoClose {  top:.2em; right:.2em;}
+.CtxtMenu_InfoContent {  overflow:auto; text-align:left; font-size:80%;  padding:.4em .6em; border:1px inset; margin:1em 0px;  max-height:20em; max-width:30em; background-color:#EEEEEE;  white-space:normal;}
+.CtxtMenu_Info.CtxtMenu_MousePost {outline:none;}
+.CtxtMenu_Info {  position:fixed; left:50%; width:auto; text-align:center;  border:3px outset; padding:1em 2em; background-color:#DDDDDD;  color:black;  cursor:default; font-family:message-box; font-size:120%;  font-style:normal; text-indent:0; text-transform:none;  line-height:normal; letter-spacing:normal; word-spacing:normal;  word-wrap:normal; white-space:nowrap; float:none; z-index:201;  border-radius: 15px;                     /* Opera 10.5 and IE9 */  -webkit-border-radius:15px;               /* Safari and Chrome */  -moz-border-radius:15px;                  /* Firefox */  -khtml-border-radius:15px;                /* Konqueror */  box-shadow:0px 10px 20px #808080;         /* Opera 10.5 and IE9 */  -webkit-box-shadow:0px 10px 20px #808080; /* Safari 3 & Chrome */  -moz-box-shadow:0px 10px 20px #808080;    /* Forefox 3.5 */  -khtml-box-shadow:0px 10px 20px #808080;  /* Konqueror */  filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color="gray", Positive="true"); /* IE */}
+</style><style type="text/css">.CtxtMenu_MenuClose {  position:absolute;  cursor:pointer;  display:inline-block;  border:2px solid #AAA;  border-radius:18px;  -webkit-border-radius: 18px;             /* Safari and Chrome */  -moz-border-radius: 18px;                /* Firefox */  -khtml-border-radius: 18px;              /* Konqueror */  font-family: "Courier New", Courier;  font-size:24px;  color:#F0F0F0}
+.CtxtMenu_MenuClose span {  display:block; background-color:#AAA; border:1.5px solid;  border-radius:18px;  -webkit-border-radius: 18px;             /* Safari and Chrome */  -moz-border-radius: 18px;                /* Firefox */  -khtml-border-radius: 18px;              /* Konqueror */  line-height:0;  padding:8px 0 6px     /* may need to be browser-specific */}
+.CtxtMenu_MenuClose:hover {  color:white!important;  border:2px solid #CCC!important}
+.CtxtMenu_MenuClose:hover span {  background-color:#CCC!important}
+.CtxtMenu_MenuClose:hover:focus {  outline:none}
+</style><style type="text/css">.CtxtMenu_Menu {  position:absolute;  background-color:white;  color:black;  width:auto; padding:5px 0px;  border:1px solid #CCCCCC; margin:0; cursor:default;  font: menu; text-align:left; text-indent:0; text-transform:none;  line-height:normal; letter-spacing:normal; word-spacing:normal;  word-wrap:normal; white-space:nowrap; float:none; z-index:201;  border-radius: 5px;                     /* Opera 10.5 and IE9 */  -webkit-border-radius: 5px;             /* Safari and Chrome */  -moz-border-radius: 5px;                /* Firefox */  -khtml-border-radius: 5px;              /* Konqueror */  box-shadow:0px 10px 20px #808080;         /* Opera 10.5 and IE9 */  -webkit-box-shadow:0px 10px 20px #808080; /* Safari 3 & Chrome */  -moz-box-shadow:0px 10px 20px #808080;    /* Forefox 3.5 */  -khtml-box-shadow:0px 10px 20px #808080;  /* Konqueror */}
+.CtxtMenu_MenuItem {  padding: 1px 2em;  background:transparent;}
+.CtxtMenu_MenuArrow {  position:absolute; right:.5em; padding-top:.25em; color:#666666;  font-family: null; font-size: .75em}
+.CtxtMenu_MenuActive .CtxtMenu_MenuArrow {color:white}
+.CtxtMenu_MenuArrow.CtxtMenu_RTL {left:.5em; right:auto}
+.CtxtMenu_MenuCheck {  position:absolute; left:.7em;  font-family: null}
+.CtxtMenu_MenuCheck.CtxtMenu_RTL { right:.7em; left:auto }
+.CtxtMenu_MenuRadioCheck {  position:absolute; left: .7em;}
+.CtxtMenu_MenuRadioCheck.CtxtMenu_RTL {  right: .7em; left:auto}
+.CtxtMenu_MenuInputBox {  padding-left: 1em; right:.5em; color:#666666;  font-family: null;}
+.CtxtMenu_MenuInputBox.CtxtMenu_RTL {  left: .1em;}
+.CtxtMenu_MenuComboBox {  left:.1em; padding-bottom:.5em;}
+.CtxtMenu_MenuSlider {  left: .1em;}
+.CtxtMenu_SliderValue {  position:absolute; right:.1em; padding-top:.25em; color:#333333;  font-size: .75em}
+.CtxtMenu_SliderBar {  outline: none; background: #d3d3d3}
+.CtxtMenu_MenuLabel {  padding: 1px 2em 3px 1.33em;  font-style:italic}
+.CtxtMenu_MenuRule {  border-top: 1px solid #DDDDDD;  margin: 4px 3px;}
+.CtxtMenu_MenuDisabled {  color:GrayText}
+.CtxtMenu_MenuActive {  background-color: #606872;  color: white;}
+.CtxtMenu_MenuDisabled:focus {  background-color: #E8E8E8}
+.CtxtMenu_MenuLabel:focus {  background-color: #E8E8E8}
+.CtxtMenu_ContextMenu:focus {  outline:none}
+.CtxtMenu_ContextMenu .CtxtMenu_MenuItem:focus {  outline:none}
+.CtxtMenu_SelectionMenu {  position:relative; float:left;  border-bottom: none; -webkit-box-shadow:none; -webkit-border-radius:0px; }
+.CtxtMenu_SelectionItem {  padding-right: 1em;}
+.CtxtMenu_Selection {  right: 40%; width:50%; }
+.CtxtMenu_SelectionBox {  padding: 0em; max-height:20em; max-width: none;  background-color:#FFFFFF;}
+.CtxtMenu_SelectionDivider {  clear: both; border-top: 2px solid #000000;}
+.CtxtMenu_Menu .CtxtMenu_MenuClose {  top:-10px; left:-10px}
+</style><style id="MJX-CHTML-styles">
+mjx-container[jax="CHTML"] {
+  line-height: 0;
+}
+
+mjx-container [space="1"] {
+  margin-left: .111em;
+}
+
+mjx-container [space="2"] {
+  margin-left: .167em;
+}
+
+mjx-container [space="3"] {
+  margin-left: .222em;
+}
+
+mjx-container [space="4"] {
+  margin-left: .278em;
+}
+
+mjx-container [space="5"] {
+  margin-left: .333em;
+}
+
+mjx-container [rspace="1"] {
+  margin-right: .111em;
+}
+
+mjx-container [rspace="2"] {
+  margin-right: .167em;
+}
+
+mjx-container [rspace="3"] {
+  margin-right: .222em;
+}
+
+mjx-container [rspace="4"] {
+  margin-right: .278em;
+}
+
+mjx-container [rspace="5"] {
+  margin-right: .333em;
+}
+
+mjx-container [size="s"] {
+  font-size: 70.7%;
+}
+
+mjx-container [size="ss"] {
+  font-size: 50%;
+}
+
+mjx-container [size="Tn"] {
+  font-size: 60%;
+}
+
+mjx-container [size="sm"] {
+  font-size: 85%;
+}
+
+mjx-container [size="lg"] {
+  font-size: 120%;
+}
+
+mjx-container [size="Lg"] {
+  font-size: 144%;
+}
+
+mjx-container [size="LG"] {
+  font-size: 173%;
+}
+
+mjx-container [size="hg"] {
+  font-size: 207%;
+}
+
+mjx-container [size="HG"] {
+  font-size: 249%;
+}
+
+mjx-container [width="full"] {
+  width: 100%;
+}
+
+mjx-box {
+  display: inline-block;
+}
+
+mjx-block {
+  display: block;
+}
+
+mjx-itable {
+  display: inline-table;
+}
+
+mjx-row {
+  display: table-row;
+}
+
+mjx-row > * {
+  display: table-cell;
+}
+
+mjx-mtext {
+  display: inline-block;
+}
+
+mjx-mstyle {
+  display: inline-block;
+}
+
+mjx-merror {
+  display: inline-block;
+  color: red;
+  background-color: yellow;
+}
+
+mjx-mphantom {
+  visibility: hidden;
+}
+
+_::-webkit-full-page-media, _:future, :root mjx-container {
+  will-change: opacity;
+}
+
+mjx-assistive-mml {
+  position: absolute !important;
+  top: 0px;
+  left: 0px;
+  clip: rect(1px, 1px, 1px, 1px);
+  padding: 1px 0px 0px 0px !important;
+  border: 0px !important;
+  display: block !important;
+  width: auto !important;
+  overflow: hidden !important;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+mjx-assistive-mml[display="block"] {
+  width: 100% !important;
+}
+
+mjx-math {
+  display: inline-block;
+  text-align: left;
+  line-height: 0;
+  text-indent: 0;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 100%;
+  font-size-adjust: none;
+  letter-spacing: normal;
+  border-collapse: collapse;
+  word-wrap: normal;
+  word-spacing: normal;
+  white-space: nowrap;
+  direction: ltr;
+  padding: 1px 0;
+}
+
+mjx-container[jax="CHTML"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="CHTML"][display="true"][width="full"] {
+  display: flex;
+}
+
+mjx-container[jax="CHTML"][display="true"] mjx-math {
+  padding: 0;
+}
+
+mjx-container[jax="CHTML"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="CHTML"][justify="right"] {
+  text-align: right;
+}
+
+mjx-c::before {
+  display: block;
+  width: 0;
+}
+
+.MJX-TEX {
+  font-family: MJXZERO, MJXTEX;
+}
+
+.TEX-B {
+  font-family: MJXZERO, MJXTEX-B;
+}
+
+.TEX-I {
+  font-family: MJXZERO, MJXTEX-I;
+}
+
+.TEX-MI {
+  font-family: MJXZERO, MJXTEX-MI;
+}
+
+.TEX-BI {
+  font-family: MJXZERO, MJXTEX-BI;
+}
+
+.TEX-S1 {
+  font-family: MJXZERO, MJXTEX-S1;
+}
+
+.TEX-S2 {
+  font-family: MJXZERO, MJXTEX-S2;
+}
+
+.TEX-S3 {
+  font-family: MJXZERO, MJXTEX-S3;
+}
+
+.TEX-S4 {
+  font-family: MJXZERO, MJXTEX-S4;
+}
+
+.TEX-A {
+  font-family: MJXZERO, MJXTEX-A;
+}
+
+.TEX-C {
+  font-family: MJXZERO, MJXTEX-C;
+}
+
+.TEX-CB {
+  font-family: MJXZERO, MJXTEX-CB;
+}
+
+.TEX-FR {
+  font-family: MJXZERO, MJXTEX-FR;
+}
+
+.TEX-FRB {
+  font-family: MJXZERO, MJXTEX-FRB;
+}
+
+.TEX-SS {
+  font-family: MJXZERO, MJXTEX-SS;
+}
+
+.TEX-SSB {
+  font-family: MJXZERO, MJXTEX-SSB;
+}
+
+.TEX-SSI {
+  font-family: MJXZERO, MJXTEX-SSI;
+}
+
+.TEX-SC {
+  font-family: MJXZERO, MJXTEX-SC;
+}
+
+.TEX-T {
+  font-family: MJXZERO, MJXTEX-T;
+}
+
+.TEX-V {
+  font-family: MJXZERO, MJXTEX-V;
+}
+
+.TEX-VB {
+  font-family: MJXZERO, MJXTEX-VB;
+}
+
+mjx-stretchy-v mjx-c, mjx-stretchy-h mjx-c {
+  font-family: MJXZERO, MJXTEX-S1, MJXTEX-S4, MJXTEX, MJXTEX-A ! important;
+}
+
+@font-face /* 0 */ {
+  font-family: MJXZERO;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Zero.woff") format("woff");
+}
+
+@font-face /* 1 */ {
+  font-family: MJXTEX;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Regular.woff") format("woff");
+}
+
+@font-face /* 2 */ {
+  font-family: MJXTEX-B;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Bold.woff") format("woff");
+}
+
+@font-face /* 3 */ {
+  font-family: MJXTEX-I;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Math-Italic.woff") format("woff");
+}
+
+@font-face /* 4 */ {
+  font-family: MJXTEX-MI;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Italic.woff") format("woff");
+}
+
+@font-face /* 5 */ {
+  font-family: MJXTEX-BI;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Math-BoldItalic.woff") format("woff");
+}
+
+@font-face /* 6 */ {
+  font-family: MJXTEX-S1;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size1-Regular.woff") format("woff");
+}
+
+@font-face /* 7 */ {
+  font-family: MJXTEX-S2;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size2-Regular.woff") format("woff");
+}
+
+@font-face /* 8 */ {
+  font-family: MJXTEX-S3;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size3-Regular.woff") format("woff");
+}
+
+@font-face /* 9 */ {
+  font-family: MJXTEX-S4;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size4-Regular.woff") format("woff");
+}
+
+@font-face /* 10 */ {
+  font-family: MJXTEX-A;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_AMS-Regular.woff") format("woff");
+}
+
+@font-face /* 11 */ {
+  font-family: MJXTEX-C;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Calligraphic-Regular.woff") format("woff");
+}
+
+@font-face /* 12 */ {
+  font-family: MJXTEX-CB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Calligraphic-Bold.woff") format("woff");
+}
+
+@font-face /* 13 */ {
+  font-family: MJXTEX-FR;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Fraktur-Regular.woff") format("woff");
+}
+
+@font-face /* 14 */ {
+  font-family: MJXTEX-FRB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Fraktur-Bold.woff") format("woff");
+}
+
+@font-face /* 15 */ {
+  font-family: MJXTEX-SS;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_SansSerif-Regular.woff") format("woff");
+}
+
+@font-face /* 16 */ {
+  font-family: MJXTEX-SSB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_SansSerif-Bold.woff") format("woff");
+}
+
+@font-face /* 17 */ {
+  font-family: MJXTEX-SSI;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_SansSerif-Italic.woff") format("woff");
+}
+
+@font-face /* 18 */ {
+  font-family: MJXTEX-SC;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Script-Regular.woff") format("woff");
+}
+
+@font-face /* 19 */ {
+  font-family: MJXTEX-T;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Typewriter-Regular.woff") format("woff");
+}
+
+@font-face /* 20 */ {
+  font-family: MJXTEX-V;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Vector-Regular.woff") format("woff");
+}
+
+@font-face /* 21 */ {
+  font-family: MJXTEX-VB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Vector-Bold.woff") format("woff");
+}
+</style></head>
+
+    <body>
+        
+        <div id="topRibbon"></div>
+        
+
+        <div id="wrap">
+
+            
+            <div id="topBarContainer">
+
+                <table style="width: 1080px;">
+                    <tbody><tr>
+                        <td style="width: 100px;">
+                            <a href="/"><img class="logo" src="/img/math-academy-350-logo.png"></a>
+                        </td>
+                        <td>
+                            <div id="headerLinks">
+                                
+                                    
+                                        <a id="learnHeaderLink" class="headerLink" href="/learn">LEARN</a>
+                                        
+                                     
+
+                                         
+
+                                                                     
+                                                                                        
+                                                                                                   
+                                                    
+                                             
+                                    
+                                             
+
+                                    <a id="coursesHeaderLink" class="headerLink" onmouseover="showCoursesMenu(this, 'coursesMenu');">COURSES</a>  
+
+                                  
+                            </div>
+
+                            
+
+                            <div id="coursesMenu">
+                                <table id="coursesMenu-coursesTable" cellspacing="0" cellpadding="0">
+                                <tbody><tr>
+                                    <td class="coursesMenu-categoryList" style="padding-right: 15px;">
+                                        <div class="coursesMenu-categoryHeader">Elementary School</div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/4th-grade-math">4th Grade Math</a></div>                                             
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/5th-grade-math">5th Grade Math</a></div>         
+                                        
+                                        <div class="coursesMenu-categoryHeader" style="margin-top: 20px;">Middle School</div>                                        
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/6th-grade-math">6th Grade Math</a></div>         
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/7th-grade-math">7th Grade Math</a></div>         
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink">8th Grade Math</a> *</div>         
+
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/prealgebra">Prealgebra</a></div>
+                                
+                                        <div class="coursesMenu-categoryHeader" style="margin-top: 20px;">High School</div>
+
+                                        <div class="coursesMenu-courseSequence" style="margin-top: 20px;">Traditional</div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/algebra-i">Algebra I</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/geometry">Geometry</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/algebra-ii">Algebra II</a></div>       
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/precalculus">Precalculus</a></div> 
+
+                                        <div class="coursesMenu-courseSequence">Integrated Math</div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/integrated-math-i">Integrated Math I</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/integrated-math-ii">Integrated Math II</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/integrated-math-iii">Integrated Math III</a></div>   
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/precalculus">Precalculus</a></div> 
+                                
+
+                                        <div class="coursesMenu-courseSequence">Integrated Math (Honors)</div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/integrated-math-i-honors">Integrated Math I (Honors)</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/integrated-math-ii-honors">Integrated Math II (Honors)</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/integrated-math-iii-honors">Integrated Math III (Honors)</a></div>                                     
+
+                                        <div class="coursesMenu-categoryHeader" style="margin-top: 20px;">Test Prep</div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/sat-math-fundamentals">SAT Math Fundamentals</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/sat-math-prep">SAT Math Prep</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/act-math">ACT Math</a> *</div>
+                                    </td>
+                                    <td class="coursesMenu-categoryList">
+
+                                        <div class="coursesMenu-categoryHeader">AP Courses</div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/ap-calculus-ab">AP Calculus AB</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/ap-calculus-bc">AP Calculus BC</a></div>
+
+                                        <div class="coursesMenu-categoryHeader" style="margin-top: 20px;">Foundations Series</div>
+
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/mathematical-foundations-i">Mathematical Foundations I</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/mathematical-foundations-ii">Mathematical Foundations II</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/mathematical-foundations-iii">Mathematical Foundations III</a></div>                                        
+
+                                        <div class="coursesMenu-categoryHeader" style="margin-top: 20px;">University</div>            
+
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/calculus-i">Calculus I</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/calculus-ii">Calculus II</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/linear-algebra">Linear Algebra</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/multivariable-calculus">Multivariable Calculus</a></div>                                     
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/methods-of-proof">Methods of Proof</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/differential-equations">Differential Equations</a></div>                                           
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/discrete-mathematics">Discrete Mathematics</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/probability-and-statistics">Probability &amp; Statistics</a></div>                                        
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/mathematics-for-machine-learning">Mathematics For Machine Learning</a></div>      
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/mathematical-methods-for-the-physical-sciences-i">Mathematical Methods for the Physical Sciences I</a></div>
+                                        <div class="coursesMenu-course"><a class="coursesMenu-courseLink" href="/courses/mathematical-methods-for-the-physical-sciences-ii">Mathematical Methods for the Physical Sciences II</a></div>                                                                             
+                                                            
+                                        <div class="coursesMenu-course">
+                                            <a class="coursesMenu-courseLink" href="/courses/abstract-algebra">Abstract Algebra</a> *
+                                        </div>        
+                                    </td>
+                                </tr>
+                                </tbody></table>
+
+                                <div style="margin-top: 20px;">
+                                    * <span id="coursesMenu-underDevelopment">Currently under development</span> 
+                                </div>                            
+                            </div>                        
+                        </td>
+                        <td style="width: 250px;">
+                            <div id="topMenu">
+                                
+                                    
+
+                                        
+
+                                        
+                                            <div id="userHeader" onmouseover="showMenu(this, 'userMenu');">TP</div>
+                                        
+
+                                        <div id="userMenu">
+                                            <div id="userMenu-info">
+                                                <div id="userMenu-name">Thomas  Prada Escamilla</div>
+                                                
+                                                    <div id="userMenu-username">thomasprada</div>
+                                                
+                                            </div>
+
+                                            <div class="headerMenuItem" onmousedown="Core.navigate('/settings/profile');">Settings</div>
+
+                                            
+
+                                            <div class="headerMenuItem" onmousedown="Core.navigate('/help');">Help</div>
+
+                                            <div class="headerMenuItem" onmousedown="showSupportDialog();">Support</div>
+
+                                            <div class="headerMenuItem" onmousedown="Core.navigate('/logout');">Logout</div>                                        
+                                        </div>
+                                    
+                                                            
+                            </div> 
+                        </td>
+                    </tr>
+                </tbody></table>
+            </div>
+            
+
+            <div id="mathjaxCommands" style="display: none;">
+                <mjx-container class="MathJax CtxtMenu_Attached_0" jax="CHTML" tabindex="0" ctxtmenu_counter="0" style="font-size: 113.1%; position: relative;"><mjx-math class="MJX-TEX" aria-hidden="true"></mjx-math><mjx-assistive-mml unselectable="on" display="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"></math></mjx-assistive-mml></mjx-container>
+            </div>
+
+            <div id="content">
+                
+<link rel="stylesheet" href="/css/marketing.css" type="text/css" media="screen">
+<link rel="stylesheet" href="/css/course.css" type="text/css" media="screen">
+
+<script src="/js/course.js"></script>
+
+<div id="courseNameHeader" class="sectionFrame">
+    <section>
+        <h1>Multivariable Calculus</h1>
+
+          
+
+        <div id="courseDescription"><p>Our multivariable course provides in-depth coverage of the calculus of vector-valued and multivariable functions, vector fields, multiple integrals, line and surface integrals, and their real-world applications. This comprehensive course will prepare students for further studies in advanced mathematics, engineering, statistics, machine learning, and other fields requiring a solid foundation in multivariable calculus.</p>
+</div>
+    </section>
+</div>
+
+<div id="courseTabs">
+    <h2 id="overviewTab" class="courseTabSelected" onmousedown="showOverview()">Overview</h2>
+    <h2 id="outcomesTab" class="courseTab" onmousedown="showOutcomes()">Outcomes</h2>
+    <h2 id="contentTab" class="courseTab" onmousedown="showContent()">Content</h2>
+</div>
+
+<div id="overviewFrame" class="sectionFrame">
+    <section>
+        <p>Students enhance their understanding of vector-valued functions to include analyzing limits and continuity with vector-valued functions, applying rules of differentiation and integration, unit tangent, principal normal and binormal vectors, osculating planes, parametrization by arc length, and curvature. </p>
+<p>As part of this course, students undertake a deep dive into the differential calculus of multivariable functions, including partial derivatives, tangent planes, linear approximations, the gradient vector, directional derivatives, the multivariable chain rule, and differentials. Students then generalize their understanding of derivatives of multivariable and vector-valued functions to include the total derivative of a function, second derivatives, and multivariable Taylor polynomials. </p>
+<p>Students develop their knowledge of optimization techniques to include unconstrained optimization of multivariable functions and the role of Taylor polynomials and the Hessian determinant in classifying critical points. Students will also solve constrained optimization problems using the method of Lagrange multipliers.</p>
+<p>This course extends students' understanding of integration to multiple integrals, including their formal construction using Riemann sums, calculating multiple integrals over various domains, and applications of multiple integrals. Students explore affine and nonlinear transformations in the plane and use this to understand the role of the Jacobian in performing changes of variables with multiple integrals, including cylindrical and spherical polar coordinates. </p>
+<p>The course concludes with an exploration of vector fields, line integrals for scalar and vector-valued functions, the fundamental theorem of line integrals, circulation and flux in two-dimensional and three-dimensional vector fields, Green's theorem, surface integrals, Stokes' theorem, and the divergence theorem.</p>
+
+    </section>
+</div>
+
+<div id="outcomesFrame" class="sectionFrame">
+    <section>
+        Upon successful completion of this course, students will have mastered the following:
+
+        <ul>
+<li>Extend previous understandings of vector-valued functions to include functions with three spatial components and compute their domains, limits, derivatives, and integrals, and describe conditions for continuity and differentiability of these functions.</li>
+<li>Analyze space curves, including understanding and computing unit tangent, principal normal, and binormal vectors, osculating planes, and parameterizing a curve by arc length.</li>
+<li>Understand curvature and radius of curvature, and compute these quantities for various curves.</li>
+<li>Learn essential concepts related to multivariable functions, including their various representations, domains, ranges, limits, and continuity. </li>
+<li>Investigate important quadric surfaces and learn how to compute properties such as intersections, traces, and projections of these surfaces onto various planes.</li>
+<li>Compute partial derivatives, interpret their meaning geometrically, and apply Clairaut's theorem. </li>
+<li>Find tangent planes to multivariable functions, and understand how these relate to linear approximations.  </li>
+<li>Understand the role of the gradient vector, calculate gradient vectors, and interpret them appropriately. Understand how the gradient vector relates to the directional derivative.</li>
+<li>Use the gradient vector to compute tangent and normal lines and planes to level curves and surfaces. </li>
+<li>Apply the multivariable chain rule, including its extension to polar coordinates, implicit differentiation, and differentials.</li>
+<li>Compute derivatives of multivariable and vector-valued functions, understand their role in forming linear approximations, and their relationship with the gradient vector. </li>
+<li>Compute second derivatives of multivariable functions.</li>
+<li>Form quadratic Taylor polynomials of multivariable functions in scalar and vector form, and use these to form quadratic approximations of functions.</li>
+<li>Understand the definitions of global and local extrema of multivariable functions.</li>
+<li>Classify the critical points of unconstrained multivariable functions using their Taylor polynomials and the second partial derivatives test. Understand how the second partial derivatives test relates to quadratic forms.</li>
+<li>Master the method of Lagrange multipliers for one and multiple constraints.</li>
+<li>Describe the effects of affine and nonlinear transformations on objects in the plane.</li>
+<li>Calculate the Jacobian determinant of a transformation and use it to find critical points.</li>
+<li>Approximate volumes using Riemann sums and construct double integrals using lower and upper bounds.</li>
+<li>Calculate double integrals over rectangular domains, Type I, and Type II regions, and change the order of integration. </li>
+<li>Apply the change of variables formula for double integrals, including converting to plane polar coordinates.</li>
+<li>Calculate triple integrals over rectangular domains, Type I, Type II, and Type III regions, and change the order of integration. </li>
+<li>Master change of variables for triple integrals, including converting to cylindrical polar and spherical polar coordinates.</li>
+<li>Calculate the divergence and curl of a vector field, and describe qualitatively and quantitatively the effects these quantities describe.</li>
+<li>Understand gradient, conservative, and source-free vector fields, and calculate potential and stream functions.</li>
+<li>Compute line integrals of scalar functions in various forms, and understand their properties.</li>
+<li>Compute line integrals of vector-valued functions and understand how these can be used to find circulation and flux in two-dimensional vector fields. </li>
+<li>Apply the fundamental theorem of line integrals, and understand path independence.</li>
+<li>Master Green's theorem conceptually and computationally, including Green's theorem in flux form and methods of extension.</li>
+<li>Understand parametric surfaces, and parametrize quadric and other surfaces.</li>
+<li>Compute surface areas of surfaces and surface integrals of scalar-valued functions.</li>
+<li>Compute the flux of a vector field through a surface.</li>
+<li>Apply Stokes' theorem and relate it to Green's theorem in circulation form. </li>
+<li>Understand and apply the divergence theorem, and relate it to Green's theorem in flux form. </li>
+<li>Apply multivariable calculus concepts to real-world problems in physics, engineering, statistics, and other fields. These include calculating quantities such as mass and charge using density functions, centers of mass, moments of inertia, radii of gyration, finding the average value of a function, and computing probabilities using joint probability density functions.</li>
+</ul>
+
+    </section>
+</div>
+
+<div id="contentFrame" class="sectionFrame">
+    <section>
+         
+            <div class="unit">
+                <div class="unitHeader" onclick="toggleUnit(63);">
+                    <div class="unitNumber">1.</div> 
+                    <span class="unitName">Vector Functions and Vector Fields</span>
+                    <div id="unitArrow-63" class="unitArrow"></div>
+                    <div class="unitNumTopics">27 topics</div>
+                </div>
+                
+                <div id="unitModules-63" class="unitModules">
+                     
+                        <div class="module">
+                            <div>1.1. Vector-Valued Functions</div>
+
+                            <div id="moduleTopics-122437" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.1.</td>
+                                        <td class="topicName">
+                                            
+                                                The Domain of a Vector-Valued Function
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Limits of Vector-Valued Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Continuity and Differentiability of Vector-Valued Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Differentiation Rules for Vector-Valued Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Integration Rules for Vector-Valued Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.6.</td>
+                                        <td class="topicName">
+                                            
+                                                The Arc Length of a Vector-Valued Function
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Tangent Vectors and Tangent Lines to Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.8.</td>
+                                        <td class="topicName">
+                                            
+                                                Unit Tangent Vectors
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.9.</td>
+                                        <td class="topicName">
+                                            
+                                                Principal Normal Vectors
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.10.</td>
+                                        <td class="topicName">
+                                            
+                                                Binormal Vectors
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.11.</td>
+                                        <td class="topicName">
+                                            
+                                                The Osculating Plane
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.1.12.</td>
+                                        <td class="topicName">
+                                            
+                                                Parameterization by Arc Length
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>1.2. Curvature</div>
+
+                            <div id="moduleTopics-122439" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.2.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Introduction to Curvature
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.2.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Finding Curvature Using the Cross Product
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.2.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Radius of Curvature
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.2.4.</td>
+                                        <td class="topicName">
+                                            
+                                                The Curvature of a Plane Curve
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>1.3. Vector Fields</div>
+
+                            <div id="moduleTopics-122454" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.3.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Vector Fields
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.3.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Visualizing Vector Fields
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.3.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Gradient Vector Fields
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.3.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Conservative Vector Fields in the Cartesian Plane
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.3.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Calculating Potential Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.3.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Connected and Simply-Connected Regions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.3.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Stream Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>1.4. Divergence and Curl</div>
+
+                            <div id="moduleTopics-122455" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.4.1.</td>
+                                        <td class="topicName">
+                                            
+                                                The Divergence of a Vector Field
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.4.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Properties of the Divergence Operator
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.4.3.</td>
+                                        <td class="topicName">
+                                            
+                                                The Curl of a Vector Field
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">1.4.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Properties of the Curl Operator
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                </div>
+            </div>
+         
+            <div class="unit">
+                <div class="unitHeader" onclick="toggleUnit(65);">
+                    <div class="unitNumber">2.</div> 
+                    <span class="unitName">Multivariable Functions</span>
+                    <div id="unitArrow-65" class="unitArrow"></div>
+                    <div class="unitNumTopics">53 topics</div>
+                </div>
+                
+                <div id="unitModules-65" class="unitModules">
+                     
+                        <div class="module">
+                            <div>2.5. Introduction to Multivariable Functions</div>
+
+                            <div id="moduleTopics-122440" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.5.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Interior and Boundary Points
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.5.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Interiors and Boundaries of Sets
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.5.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Open and Closed Sets
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.5.4.</td>
+                                        <td class="topicName">
+                                            
+                                                The Domain of a Multivariable Function
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.5.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Level Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.5.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Level Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.5.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Limits and Continuity of Multivariable Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>2.6. Quadric Surfaces and Cylinders</div>
+
+                            <div id="moduleTopics-122434" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.6.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Ellipsoids
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.6.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Hyperboloids
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.6.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Paraboloids
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.6.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Elliptic Cones
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.6.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Cylinders
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.6.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Intersections of Lines and Planes With Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.6.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Identifying Quadric Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>2.7. Partial Derivatives</div>
+
+                            <div id="moduleTopics-122441" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.7.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Introduction to Partial Derivatives
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.7.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Computing Partial Derivatives Using the Rules of Differentiation
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.7.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Geometric Interpretations of Partial Derivatives
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.7.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Partial Differentiability of Multivariable Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.7.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Higher-Order Partial Derivatives
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.7.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Equality of Mixed Partial Derivatives
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.7.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Tangent Planes to Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.7.8.</td>
+                                        <td class="topicName">
+                                            
+                                                Linearization of Multivariable Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.7.9.</td>
+                                        <td class="topicName">
+                                            
+                                                Differentiating Under the Integral Sign
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>2.8. The Gradient Vector</div>
+
+                            <div id="moduleTopics-122443" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.8.1.</td>
+                                        <td class="topicName">
+                                            
+                                                The Gradient Vector
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.8.2.</td>
+                                        <td class="topicName">
+                                            
+                                                The Gradient as a Normal Vector
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.8.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Tangent Lines to Level Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.8.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Tangent Planes to Level Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.8.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Directional Derivatives
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.8.6.</td>
+                                        <td class="topicName">
+                                            
+                                                The Multivariable Mean-Value Theorem
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>2.9. The Multivariable Chain Rule</div>
+
+                            <div id="moduleTopics-122444" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.9.1.</td>
+                                        <td class="topicName">
+                                            
+                                                The Multivariable Chain Rule
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.9.2.</td>
+                                        <td class="topicName">
+                                            
+                                                The Multivariable Chain Rule With Polar Coordinates
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.9.3.</td>
+                                        <td class="topicName">
+                                            
+                                                The Multivariable Chain Rule in Vector Form
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.9.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Differentials
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>2.10. Plane Transformations</div>
+
+                            <div id="moduleTopics-122451" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.10.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Affine Transformations
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.10.2.</td>
+                                        <td class="topicName">
+                                            
+                                                The Image of an Affine Transformation
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.10.3.</td>
+                                        <td class="topicName">
+                                            
+                                                The Inverse of an Affine Transformation
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.10.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Nonlinear Transformations of Plane Regions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.10.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Polar Coordinate Transformations
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.10.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Transformations of Regions Between Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>2.11. Differentiation</div>
+
+                            <div id="moduleTopics-122470" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.11.1.</td>
+                                        <td class="topicName">
+                                            
+                                                The Jacobian
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.11.2.</td>
+                                        <td class="topicName">
+                                            
+                                                The Inverse Function Theorem
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.11.3.</td>
+                                        <td class="topicName">
+                                            
+                                                The Jacobian of a Three-Dimensional Transformation
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.11.4.</td>
+                                        <td class="topicName">
+                                            
+                                                The Derivative of a Multivariable Function
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.11.5.</td>
+                                        <td class="topicName">
+                                            
+                                                The Second Derivative of a Multivariable Function
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.11.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Second-Degree Taylor Polynomials of Multivariable Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>2.12. Optimization</div>
+
+                            <div id="moduleTopics-122445" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.12.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Global vs. Local Extrema and Critical Points of Multivariable Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.12.2.</td>
+                                        <td class="topicName">
+                                            
+                                                The Second Partial Derivatives Test
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.12.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Calculating Global Extrema of Multivariable Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.12.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Lagrange Multipliers With One Constraint
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.12.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Lagrange Multipliers With Multiple Constraints
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.12.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Optimizing Multivariable Functions Using Lagrange Multipliers
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.12.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Newton's Method for Multivariable Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">2.12.8.</td>
+                                        <td class="topicName">
+                                            
+                                                Newton's Method for Optimizing Multivariable Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                </div>
+            </div>
+         
+            <div class="unit">
+                <div class="unitHeader" onclick="toggleUnit(66);">
+                    <div class="unitNumber">3.</div> 
+                    <span class="unitName">Multiple Integrals</span>
+                    <div id="unitArrow-66" class="unitArrow"></div>
+                    <div class="unitNumTopics">36 topics</div>
+                </div>
+                
+                <div id="unitModules-66" class="unitModules">
+                     
+                        <div class="module">
+                            <div>3.13. Riemann Sums</div>
+
+                            <div id="moduleTopics-122446" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.13.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Double Summations
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.13.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Partitions of Intervals
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.13.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Calculating Double Summations Over Partitions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.13.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Approximating Volumes Using Lower Riemann Sums
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.13.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Approximating Volumes Using Upper Riemann Sums
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.13.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Lower Riemann Sums Over General Rectangular Partitions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.13.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Upper Riemann Sums Over General Rectangular Partitions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.13.8.</td>
+                                        <td class="topicName">
+                                            
+                                                Defining Double Integrals Using Lower and Upper Riemann Sums
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>3.14. Double Integrals</div>
+
+                            <div id="moduleTopics-122447" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.14.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Double Integrals Over Rectangular Domains
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.14.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Double Integrals Over Non-Rectangular Domains
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.14.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Properties of Double Integrals
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.14.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Type I and II Regions in Two-Dimensional Space
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.14.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Double Integrals Over Type I Regions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.14.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Double Integrals Over Type II Regions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.14.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Double Integrals Over Partitioned Regions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.14.8.</td>
+                                        <td class="topicName">
+                                            
+                                                Changing the Order of Integration in Double Integrals
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>3.15. Triple Integrals</div>
+
+                            <div id="moduleTopics-122450" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.15.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Repeated Integrals in Three Dimensions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.15.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Triple Integrals Over Rectangular Domains
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.15.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Type I, II, and III Regions in Three-Dimensional Space
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.15.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Triple Integrals Over Type I Regions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.15.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Triple Integrals Over Type II Regions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.15.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Triple Integrals Over Type III Regions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.15.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Calculating Volumes of Solids Using Triple Integrals
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.15.8.</td>
+                                        <td class="topicName">
+                                            
+                                                Changing the Order of Integration in Triple Integrals: Changing Projection
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.15.9.</td>
+                                        <td class="topicName">
+                                            
+                                                Changing the Order of Integration in Triple Integrals: Changing Region
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>3.16. Change of Variables for Double Integrals</div>
+
+                            <div id="moduleTopics-122452" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.16.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Double Integrals in Plane Polar Coordinates
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.16.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Double Integrals Between Polar Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.16.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Computing Areas Using a Change of Variables
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.16.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Computing Double Integrals Using a Change of Variables
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>3.17. Change of Variables for Triple Integrals</div>
+
+                            <div id="moduleTopics-122453" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.17.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Cylindrical Polar Coordinates
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.17.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Surfaces in Cylindrical Polar Coordinates
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.17.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Spherical Polar Coordinates
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.17.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Surfaces in Spherical Polar Coordinates
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.17.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Triple Integrals in Cylindrical Polar Coordinates
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.17.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Triple Integrals in Spherical Polar Coordinates
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">3.17.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Computing Triple Integrals Using a Change of Variables
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                </div>
+            </div>
+         
+            <div class="unit">
+                <div class="unitHeader" onclick="toggleUnit(67);">
+                    <div class="unitNumber">4.</div> 
+                    <span class="unitName">Line Integrals</span>
+                    <div id="unitArrow-67" class="unitArrow"></div>
+                    <div class="unitNumTopics">30 topics</div>
+                </div>
+                
+                <div id="unitModules-67" class="unitModules">
+                     
+                        <div class="module">
+                            <div>4.18. Line Integrals of Scalar Functions</div>
+
+                            <div id="moduleTopics-122456" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.18.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Simple, Closed, and Oriented Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.18.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Line Integrals of Scalar Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.18.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Properties of Line Integrals of Scalar Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.18.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Line Integrals of Scalar Functions Over Paths Expressed as Functions of X
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.18.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Line Integrals of Scalar Functions Over Paths Expressed as Functions of Y
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>4.19. Line Integrals of Scalar Functions Over Parametric Curves</div>
+
+                            <div id="moduleTopics-122457" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.19.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Line Integrals of Scalar Functions Over Line Segments
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.19.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Line Integrals of Scalar Functions Over Circles
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.19.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Line Integrals of Scalar Functions Over Ellipses
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.19.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Further Properties of Line Integrals of Scalar Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.19.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Line Integrals of Scalar Functions Over Polar Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>4.20. Line Integrals With Respect to X and Y</div>
+
+                            <div id="moduleTopics-122458" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.20.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Line Integrals With Respect to X and Y
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.20.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Properties of Line Integrals With Respect to X and Y
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.20.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Sums of Line Integrals With Respect to X and Y Over Parametric Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.20.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Sums of Line Integrals With Respect to X and Y
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>4.21. Line Integrals of Vector-Valued Functions</div>
+
+                            <div id="moduleTopics-122459" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.21.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Line Integrals of Vector-Valued Functions Over Parametric Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.21.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Line Integrals of Vector-Valued Functions Over General Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.21.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Interpreting Line Integrals of Vector-Valued Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.21.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Properties of Line Integrals of Vector-Valued Functions
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.21.5.</td>
+                                        <td class="topicName">
+                                            
+                                                The Fundamental Theorem for Line Integrals
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.21.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Path Independence of Line Integrals
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>4.22. Circulation and Flux</div>
+
+                            <div id="moduleTopics-122460" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.22.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Outward-Pointing Unit Normal Vectors in 2D
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.22.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Circulation
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.22.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Flux in Two-Dimensional Vector Fields
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.22.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Calculating Flux in Two-Dimensional Vector Fields
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.22.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Source-Free Vector Fields
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>4.23. Green's Theorem</div>
+
+                            <div id="moduleTopics-122461" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.23.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Introduction to Green's Theorem
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.23.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Green's Theorem in Polar Coordinates
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.23.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Using Green's Theorem to Calculate Area
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.23.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Extending Green's Theorem
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">4.23.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Green's Theorem in Flux Form
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                </div>
+            </div>
+         
+            <div class="unit">
+                <div class="unitHeader" onclick="toggleUnit(777);">
+                    <div class="unitNumber">5.</div> 
+                    <span class="unitName">Surface Integrals</span>
+                    <div id="unitArrow-777" class="unitArrow"></div>
+                    <div class="unitNumTopics">20 topics</div>
+                </div>
+                
+                <div id="unitModules-777" class="unitModules">
+                     
+                        <div class="module">
+                            <div>5.24. Parametric Surfaces</div>
+
+                            <div id="moduleTopics-122463" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.24.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Parametric Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.24.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Tangent Planes to Parametric Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.24.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Parametrizations of Ellipsoids and Cones
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.24.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Parametrizations of Paraboloids and Hyperboloids
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.24.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Parametrizations of Cylinders
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>5.25. Surface Area</div>
+
+                            <div id="moduleTopics-122464" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.25.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Surface Areas of Revolution: Rotation About the X-Axis
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.25.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Surface Areas of Revolution: Rotation About the Y-Axis
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.25.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Surface Areas of Revolution for Parametric Curves
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.25.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Areas of Parametric Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.25.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Surfaces of Revolution
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.25.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Areas of Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>5.26. Surface Integrals</div>
+
+                            <div id="moduleTopics-122465" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.26.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Surface Integrals Over Parametric Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.26.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Surface Integrals Over Cartesian Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.26.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Flux in Three-Dimensional Vector Fields
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.26.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Flux Through Closed Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.26.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Calculating Flux Through Parametric Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.26.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Calculating Flux Through Cartesian Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.26.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Calculating Flux Through Closed Surfaces
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.26.8.</td>
+                                        <td class="topicName">
+                                            
+                                                The Divergence Theorem
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">5.26.9.</td>
+                                        <td class="topicName">
+                                            
+                                                Stokes' Theorem
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                </div>
+            </div>
+         
+            <div class="unit">
+                <div class="unitHeader" onclick="toggleUnit(775);">
+                    <div class="unitNumber">6.</div> 
+                    <span class="unitName">Applications of Multivariable Calculus</span>
+                    <div id="unitArrow-775" class="unitArrow"></div>
+                    <div class="unitNumTopics">21 topics</div>
+                </div>
+                
+                <div id="unitModules-775" class="unitModules">
+                     
+                        <div class="module">
+                            <div>6.27. Vector Mechanics</div>
+
+                            <div id="moduleTopics-122469" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.27.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Velocity and Acceleration as Functions of Displacement
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.27.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Determining Properties of Objects Described as Functions of Displacement
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.27.3.</td>
+                                        <td class="topicName">
+                                            
+                                                The Components of Acceleration
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.27.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Newton's Second Law
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.27.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Applying Newton's Second Law in the Plane
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.27.6.</td>
+                                        <td class="topicName">
+                                            
+                                                The Work-Energy Principle
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.27.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Circular Motion About the Origin
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>6.28. Applications of Multiple Integrals</div>
+
+                            <div id="moduleTopics-122449" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.28.1.</td>
+                                        <td class="topicName">
+                                            
+                                                The Average Value of a Multivariable Function
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.28.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Density, Mass, and Charge of Plane Laminas
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.28.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Moments and Center of Mass
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.28.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Moments and Centers of Mass of Thin Rods
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.28.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Moments and Centers of Mass of Plane Laminas
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.28.6.</td>
+                                        <td class="topicName">
+                                            
+                                                Moments of Inertia of Laminas About the Coordinate Axes
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.28.7.</td>
+                                        <td class="topicName">
+                                            
+                                                Moments of Inertia of Laminas About Other Axes
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.28.8.</td>
+                                        <td class="topicName">
+                                            
+                                                Calculating the Radius of Gyration of a Plane Lamina
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.28.9.</td>
+                                        <td class="topicName">
+                                            
+                                                The Parallel Axis Theorem
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                        <div class="module">
+                            <div>6.29. Random Variables</div>
+
+                            <div id="moduleTopics-122474" class="moduleTopics">
+                                <table>
+                                                   
+                                    <tbody><tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.29.1.</td>
+                                        <td class="topicName">
+                                            
+                                                Probability Density Functions of Continuous Random Variables
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.29.2.</td>
+                                        <td class="topicName">
+                                            
+                                                Calculating Probabilities With Continuous Random Variables
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.29.3.</td>
+                                        <td class="topicName">
+                                            
+                                                Continuous Random Variables Over Infinite Domains
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.29.4.</td>
+                                        <td class="topicName">
+                                            
+                                                Joint Distributions for Discrete Random Variables
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                                   
+                                    <tr>
+                                        <td><div class="topicCircle" style=""></div></td>
+                                        <td class="topicNumber">6.29.5.</td>
+                                        <td class="topicName">
+                                            
+                                                Joint Distributions for Continuous Random Variables
+                                                                                        
+                                        </td>
+                                    </tr>                                                                        
+                                 
+                                </tbody></table>                                 
+                            </div>
+                        </div>
+                     
+                </div>
+            </div>
+          
+    </section>
+</div>
+
+            
+            </div> 
+        </div>
+
+        <link rel="stylesheet" href="/css/support-dialog.css">
+
+<script type="text/javascript" src="/js/support-dialog.js"></script>
+
+<div id="supportDialog">
+    <div id="supportDialog-title">Support</div>
+
+    <div id="supportDialog-message">
+        If you need support, please email <b>support@mathacademy.com</b>.
+    </div>
+
+    <div id="supportDialog-buttons">
+        <div id="supportDialog-closeButton">Close</div>
+    </div>
+</div>
+        <link rel="stylesheet" href="/css/xp-goals-dialog.css">
+
+<script type="text/javascript" src="/js/xp-goals-dialog.js"></script>
+
+<div id="xpGoalsDialog">
+    <div id="xpGoalsDialog-title">XP Goals</div>
+
+    <table id="xpGoalsDialog-goals" cellpadding="0" cellspacing="0">
+        <tbody><tr>
+            <td class="xpGoalsDialog-dayOfWeek">Sun</td>
+            <td class="xpGoalsDialog-dayOfWeek">Mon</td>
+            <td class="xpGoalsDialog-dayOfWeek">Tue</td>
+            <td class="xpGoalsDialog-dayOfWeek">Wed</td>
+            <td class="xpGoalsDialog-dayOfWeek">Thu</td>
+            <td class="xpGoalsDialog-dayOfWeek">Fri</td>
+            <td class="xpGoalsDialog-dayOfWeek">Sat</td>
+        </tr>
+        <tr>
+            <td><input id="xpGoalsDialog-sunGoal" class="xpGoalsDialog-goal" type="text"> </td>
+            <td><input id="xpGoalsDialog-monGoal" class="xpGoalsDialog-goal" type="text"> </td>
+            <td><input id="xpGoalsDialog-tueGoal" class="xpGoalsDialog-goal" type="text"> </td>
+            <td><input id="xpGoalsDialog-wedGoal" class="xpGoalsDialog-goal" type="text"> </td>
+            <td><input id="xpGoalsDialog-thuGoal" class="xpGoalsDialog-goal" type="text"> </td>
+            <td><input id="xpGoalsDialog-friGoal" class="xpGoalsDialog-goal" type="text"> </td>
+            <td><input id="xpGoalsDialog-satGoal" class="xpGoalsDialog-goal" type="text"> </td>
+        </tr> 
+    </tbody></table>
+
+
+    <div id="xpGoalsDialog-courseCompletionText"></div>
+
+    <div id="xpGoalsDialog-pausedFrame">
+        <input id="xpGoalsDialog-paused" name="xpGoalsDialog-paused" type="checkbox"> 
+        <label id="xpGoalsDialog-pausedLabel" for="xpGoalsDialog-paused">Paused</label>
+    </div>
+
+    <div id="xpGoalsDialog-buttonBar">
+        <div id="xpGoalsDialog-submitButton">SUBMIT</div>
+        <div id="xpGoalsDialog-cancelButton">CANCEL</div>
+    </div>
+</div>
+        <link rel="stylesheet" href="/css/course-dialog.css">
+
+<script type="text/javascript" src="/js/course-dialog.js"></script>
+
+<div id="courseDialog">
+    <div id="courseDialog-title">Change Course</div>
+
+    <div id="courseDialog-course">
+        <label id="courseDialog-courseLabel">Course</label>
+
+        <select id="courseDialog-courseSelect">
+            <option selected="">-</option>
+        </select>
+    </div>
+
+    <div id="courseDialog-buttonBar">
+        <div id="courseDialog-submitButton">SUBMIT</div>
+        <div id="courseDialog-cancelButton">CANCEL</div>
+    </div>
+</div>
+
+                
+
+                                    
+    
+              
+    
+</body></html>

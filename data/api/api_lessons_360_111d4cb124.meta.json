@@ -1,0 +1,12 @@
+{
+  "url": "https://www.mathacademy.com/api/lessons/360",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "source_page": "https://www.mathacademy.com/topics/360",
+  "capture_kind": "direct_lesson_api",
+  "fetched_at": "2026-05-12T04:13:43.334412+00:00",
+  "payload_path": "data/api/api_lessons_360_111d4cb124.json",
+  "bytes": 177756,
+  "content_hash": "d2bed461554d386c7af7ec4d34f3c244d8e38c26280590475fa3f89253d6a884",
+  "parse_error": null
+}

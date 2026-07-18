@@ -1,0 +1,38 @@
+{
+  "url": "https://www.mathacademy.com/tasks/8480816/topics/434/review",
+  "final_url": "https://www.mathacademy.com/tasks/8480816/topics/434/review",
+  "title": "Math Academy",
+  "http_status": 200,
+  "page_type": "lesson_or_review_page",
+  "fetched_at": "2026-05-12T03:35:45.262184+00:00",
+  "raw_path": "data/raw/tasks_8480816_topics_434_review_0f641cc104.html",
+  "html_bytes": 72281,
+  "content_hash": "7205c2cf2b4e2e60289c350987db480a0ec0c39f139c6c6e52b1e6d7379105cc",
+  "xhr_or_fetch": [
+    {
+      "url": "https://www.mathacademy.com/api/tasks/8480816/events",
+      "status": 200,
+      "resource_type": "xhr",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "url": "https://www.mathacademy.com/api/tasks/8480816/events",
+      "status": 200,
+      "resource_type": "xhr",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "url": "https://www.mathacademy.com/api/tasks/8480816/review/434/state",
+      "status": 200,
+      "resource_type": "xhr",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "url": "https://www.mathacademy.com/api/tasks/8480816/events",
+      "status": 200,
+      "resource_type": "xhr",
+      "content_type": "application/json; charset=utf-8"
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://www.mathacademy.com/api/lessons/443",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "source_page": "https://www.mathacademy.com/topics/443",
+  "capture_kind": "direct_lesson_api",
+  "fetched_at": "2026-05-12T04:13:59.656122+00:00",
+  "payload_path": "data/api/api_lessons_443_be518c5c50.json",
+  "bytes": 348550,
+  "content_hash": "65c276ba51171496e3d1c42c84904a690c94e7800abb6251d31ab28b92e0eee9",
+  "parse_error": null
+}

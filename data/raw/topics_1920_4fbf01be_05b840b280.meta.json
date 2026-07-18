@@ -1,0 +1,38 @@
+{
+  "url": "https://www.mathacademy.com/topics/1920?courseId=145",
+  "final_url": "https://www.mathacademy.com/topics/1920?courseId=145",
+  "title": "Math Academy",
+  "http_status": 200,
+  "page_type": "lesson_or_review_page",
+  "fetched_at": "2026-05-12T03:35:51.624424+00:00",
+  "raw_path": "data/raw/topics_1920_4fbf01be_05b840b280.html",
+  "html_bytes": 449654,
+  "content_hash": "1987b27cc3e7dbd45ff278a49a7741ee96652fd4e13b70f2f627d9a6caede7df",
+  "xhr_or_fetch": [
+    {
+      "url": "https://www.mathacademy.com/api/lessons/1920",
+      "status": 200,
+      "resource_type": "xhr",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "url": "https://www.mathacademy.com/api/tasks/10153635/events",
+      "status": 200,
+      "resource_type": "xhr",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "url": "https://www.mathacademy.com/api/tasks/10153635/events",
+      "status": 200,
+      "resource_type": "xhr",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "url": "https://www.mathacademy.com/api/tasks/10153635/events",
+      "status": 200,
+      "resource_type": "xhr",
+      "content_type": "application/json; charset=utf-8"
+    }
+  ],
+  "error": null
+}

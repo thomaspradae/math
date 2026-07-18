@@ -1,0 +1,65 @@
+{
+  "courses": 4,
+  "topics": 1341,
+  "course_ids": [
+    "113",
+    "111",
+    "136",
+    "145"
+  ],
+  "fetched_pages": 4,
+  "fetch_results": [
+    {
+      "url": "https://www.mathacademy.com/courses/113/progress",
+      "final_url": "https://www.mathacademy.com/courses/113/progress",
+      "title": "Math Academy",
+      "http_status": 200,
+      "page_type": "login_or_redirect",
+      "fetched_at": "2026-05-12T04:12:34.210433+00:00",
+      "raw_path": "data/raw/courses_113_progress_01e8ac5314.html",
+      "html_bytes": 294236,
+      "content_hash": "aa16e3622dfc3451445f6c070cf737a4adcd894c19a6e8dcdd6ae70c27bb7166",
+      "xhr_or_fetch": [],
+      "error": null
+    },
+    {
+      "url": "https://www.mathacademy.com/courses/111/progress",
+      "final_url": "https://www.mathacademy.com/courses/111/progress",
+      "title": "Math Academy",
+      "http_status": 200,
+      "page_type": "course_page",
+      "fetched_at": "2026-05-12T04:12:36.151094+00:00",
+      "raw_path": "data/raw/courses_111_progress_fe8237b62f.html",
+      "html_bytes": 304911,
+      "content_hash": "3c640d4e4b598fb636f260093b835130a683cee1363696437cb33d17596cd28d",
+      "xhr_or_fetch": [],
+      "error": null
+    },
+    {
+      "url": "https://www.mathacademy.com/courses/136/progress",
+      "final_url": "https://www.mathacademy.com/courses/136/progress",
+      "title": "Math Academy",
+      "http_status": 200,
+      "page_type": "course_page",
+      "fetched_at": "2026-05-12T04:12:38.162822+00:00",
+      "raw_path": "data/raw/courses_136_progress_ef1aa27daa.html",
+      "html_bytes": 290952,
+      "content_hash": "1c643ad7f590c468095cd85e1150f0273aa2e467002344704811ccb833751ea6",
+      "xhr_or_fetch": [],
+      "error": null
+    },
+    {
+      "url": "https://www.mathacademy.com/courses/145/progress",
+      "final_url": "https://www.mathacademy.com/courses/145/progress",
+      "title": "Math Academy",
+      "http_status": 200,
+      "page_type": "course_page",
+      "fetched_at": "2026-05-12T04:12:40.222517+00:00",
+      "raw_path": "data/raw/courses_145_progress_fc97338bd8.html",
+      "html_bytes": 267880,
+      "content_hash": "4667519e791f0ba48043118c45c6a0d3d05cd6454b1046543afad75cadbba6fc",
+      "xhr_or_fetch": [],
+      "error": null
+    }
+  ]
+}
